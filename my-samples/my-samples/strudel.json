@@ -1,0 +1,26 @@
+{
+  "_base": "https://raw.githubusercontent.com/USER/my-samples/main/",
+  "mykick": [
+    "drums/kick_1.wav",
+    "drums/kick_2.wav",
+    "drums/kick_3.wav"
+  ],
+  "mysnare": [
+    "drums/snare_1.wav",
+    "drums/snare_2.wav"
+  ],
+  "myhat": [
+    "drums/hat_closed.wav",
+    "drums/hat_open.wav"
+  ],
+  "myclap": [
+    "drums/clap_1.wav"
+  ],
+  "mybass": [
+    "synth/bass_c.wav",
+    "synth/bass_g.wav"
+  ],
+  "mypad": [
+    "synth/pad_cmin.wav"
+  ]
+}
